@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[22016,["/BUCENG-CELE/_next/static/chunks/28fadbd0c5810486.js"],""]
+3:I[97367,["/BUCENG-CELE/_next/static/chunks/ff1a16fafef87110.js","/BUCENG-CELE/_next/static/chunks/3d060d449bada4c1.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"buildId":"ZX3bAk8KoYS3zqnhlWbob","rsc":["$","$1","c",{"children":[["$","div",null,{"className":"rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-8 text-center shadow-[0_30px_80px_rgba(17,16,19,0.12)]","children":[["$","p",null,{"className":"text-xs font-semibold uppercase tracking-[0.3em] text-[var(--text-muted)]","children":"Page Not Found"}],["$","h1",null,{"className":"mt-4 text-3xl font-semibold text-[var(--text)]","children":"We could not locate that topic."}],["$","p",null,{"className":"mt-3 text-sm text-[var(--text-muted)]","children":"Head back to the topic library and continue your review."}],["$","$L2",null,{"href":"/","className":"mt-6 inline-flex rounded-full border border-[var(--border)] px-5 py-2 text-xs font-semibold uppercase tracking-[0.22em] text-[var(--text)] transition hover:border-[var(--accent)]","children":"Back to Home"}]]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+5:null
