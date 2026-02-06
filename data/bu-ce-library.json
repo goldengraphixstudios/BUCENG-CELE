@@ -1,0 +1,177 @@
+{
+  "topics": [
+    {
+      "topicId": "fundamentals-of-fluid-flow",
+      "topicTitle": "Fundamentals of Fluid Flow",
+      "field": "Fluid Mechanics",
+      "date": "2026-01-16",
+      "questions": [
+        {
+          "questionId": "fundamentals-of-fluid-flow-s01",
+          "date": "2026-01-16",
+          "questionText": "Situation 1 – Water flows through a 100 mm diameter pipe at a velocity of 4 $m/s$. Compute for the ff:\nTasks:\n- Volume flow rate in $m^3/s$ and $L/s$\n- Mass flow rate in $kg/s$\n- Weight flow rate in $N/s$\nGiven:\n- Diameter (d) = 100 mm\n- Velocity (v) = 4 $m/s$\nRequired:\n- Volume flow rate (Q)\n- Mass flow rate (M)\n- Weight flow rate (W)",
+          "media": [],
+          "solutionText": "",
+          "solutionSteps": [
+            "$$Q = Av$$",
+            "$$= \\frac{\\pi}{4}(0.1 m)(4 m/s)$$",
+            "$$Q = 0.031416 m^3/s$$",
+            "$$\\mathbf{Q} = \\mathbf{31}.\\mathbf{416} \\mathbf{L}/\\mathbf{s}$$",
+            "$$\\mathbf{Q} = \\mathbf{0}.\\mathbf{031} \\mathbf{m}^\\mathbf{3}/\\mathbf{s}$$",
+            "$$M = \\rho Q$$",
+            "$$=1000\\left(0.031\\right)$$",
+            "$$\\mathbf{M} = \\mathbf{31} \\mathbf{kg}/\\mathbf{s}$$",
+            "$$W = \\delta Q$$",
+            "$$=9810\\left(0.031\\right)$$",
+            "$$\\mathbf{W}=\\mathbf{304}.\\mathbf{11} \\mathbf{N}/\\mathbf{s}$$"
+          ]
+        },
+        {
+          "questionId": "fundamentals-of-fluid-flow-s02",
+          "date": "2026-01-16",
+          "questionText": "Situation 2 – Neglecting air resistance, determine to what height a vertical jet of water could rise if projected with a velocity of 32 $m/s$?\nGiven:\n- Velocity (v) = 32 $m/s$\nRequired:\n- Height (H)",
+          "media": [],
+          "solutionText": "",
+          "solutionSteps": [
+            "$$H = \\frac{v^2}{2g}$$",
+            "$$= \\frac{{(32 m/s)}^2}{2(9.81 m/s^2)}$$",
+            "$$\\mathbf{H} = \\mathbf{52}.\\mathbf{192} \\mathbf{m}$$"
+          ]
+        },
+        {
+          "questionId": "fundamentals-of-fluid-flow-s03",
+          "date": "2026-01-16",
+          "questionText": "Situation 3 – If a jet is inclined upward 30° from the horizontal, what must be its velocity to reach over a 4 m wall at a horizontal distance of 25 m. Neglect friction.\nGiven:\n- Angle θ = 30°\n- Vertical distance (y) = 4 m\n- Horizontal distance (x) = 25 m\nRequired:\n- Velocity (v)",
+          "media": [
+            "/media/image2.png"
+          ],
+          "solutionText": "",
+          "solutionSteps": [
+            "$$y = xtan\\theta-\\frac{gx^2}{2v^2{\\cos{\\theta}}^2}$$",
+            "$$4 m = 25 m[tan(30)]- \\frac{9.81  m/s^2 (25  m)^2}{2v^2 [\\cos(30)^2]}$$",
+            "$$\\mathbf{v} = \\mathbf{19}.\\mathbf{793} \\mathbf{m}/\\mathbf{s}$$"
+          ]
+        },
+        {
+          "questionId": "fundamentals-of-fluid-flow-s04",
+          "date": "2026-01-16",
+          "questionText": "Situation 4 – Air is moving through a square 500 mm by 500 mm duct at 200 $m^3/min$. What is its mean velocity?\nGiven:\n- Base (b) & height (h) = 500 mm\n- Flow rate (Q) = 200 $m^3/min$\nRequired:\n- Velocity (v)",
+          "media": [],
+          "solutionText": "",
+          "solutionSteps": [
+            "$$Q = Av$$",
+            "$$200 m^3/min (\\frac{1\\min}{60 s})=(0.5{ m)}^2(v) $$",
+            "$$\\mathbf{v} = \\mathbf{13}.\\mathbf{333} \\mathbf{m}/\\mathbf{s}$$"
+          ]
+        },
+        {
+          "questionId": "fundamentals-of-fluid-flow-s05",
+          "date": "2026-01-16",
+          "questionText": "Situation 5 – The water tank in the figure is being filled through section 1 at 7 $m/s$ and through section 3 at 17 $L/s$. If water level h is constant, determine the exit velocity.\nGiven:\n- Section 1 velocity $(v_1)$ = 7 m/s\n- Section 3 flow rate $(Q_3)$ = 17 L/s\nRequired:\n- Section 2 velocity $(v_2)$",
+          "media": [
+            "/media/image3.png"
+          ],
+          "solutionText": "",
+          "solutionSteps": [
+            "$$Q_1+Q_3=Q_2$$",
+            "$$A_1v_1+Q_3=A_2v_2$$",
+            "$$\\frac{\\pi}{4}(0.04 m)^2(7 m/s) + 17 L/s = \\frac{\\pi}{4}(0.06 m)^2(v_2)$$",
+            "$$\\mathbf{v}_\\mathbf{2}=\\mathbf{9}.\\mathbf{124} \\mathbf{m}/\\mathbf{s}$$"
+          ]
+        },
+        {
+          "questionId": "fundamentals-of-fluid-flow-s06",
+          "date": "2026-01-16",
+          "questionText": "Situation 6 – A diverging tube discharges water from a reservoir at a depth of h = 12 m below the water surface. The diameter of the tube gradually increases from 150 mm at the throat to 225 mm at the outlet. Neglecting friction, determine the ff:\nTasks:\n- Maximum possible rate of discharge through this tube\n- Corresponding possible pressure at the throat\nGiven:\n- Depth (h) = 12 m\n- Diameter of throat $(D_2)$ = 150 mm\n- Diameter of outlet $(D_3)$ = 225 mm\nRequired:\n- Discharge through the tube $(Q)$\n- Pressure at the throat $(P_2)$",
+          "media": [
+            "/media/image4.png",
+            "/media/image5.png"
+          ],
+          "solutionText": "",
+          "solutionSteps": [
+            "$$\\frac{v^2}{2g}\\rightarrow\\frac{8Q^2}{\\pi^2gD^4}$$",
+            "$$E_1=E_3$$",
+            "$$(\\frac{v^2}{2g}+\\frac{P}{\\delta}+z)_1=(\\frac{v^2}{2g}+\\frac{P}{\\delta}+z)_3$$",
+            "$$0+0+12=\\frac{8Q^2}{\\pi^2(9.81 m/s^2){(0.225 m)}^4}+0+0$$",
+            "$$\\mathbf{Q}=\\mathbf{0}.\\mathbf{61}\\mathbf{m}^\\mathbf{3}/\\mathbf{s}$$",
+            "$$E_2=E_3$$",
+            "$$(\\frac{v^2}{2g}+\\frac{P}{\\delta}+z)_2=(\\frac{v^2}{2g}+\\frac{P}{\\delta}+z)_3$$",
+            "$$\\frac{8{(0.61m^3/s)}^2}{\\pi^2(9.81m/s^2){(0.15 m)}^4}+\\frac{P}{9.81 kN/m^3}+0=\\frac{[\\frac{0.61 m^3 / s}{\\frac{\\pi}{4}(0.225 m)^2}]^2}{2(9.81 m / s^2)}+0+0$$",
+            "$$\\mathbf{P}_\\mathbf{2}=\\mathbf{478}.\\mathbf{09} \\mathbf{kPa}$$"
+          ]
+        },
+        {
+          "questionId": "fundamentals-of-fluid-flow-s07",
+          "date": "2026-01-16",
+          "questionText": "Situation 7 – A horizontal pipe gradually changes from 350 mm diameter section to 125 mm diameter section.  The pressure at the 350 mm section is 120 kPa and at the 125 mm section is 80 kPa. If the flow rate is 18 $L/s$ of water, compute for the head lost between the two sections.\nGiven:\n- Diameter 1 $(D1)$ = 350 mm\n- Pressure 1 $(P1)$ = 120 kPa\n- Diameter 2 $(D2)$ = 125 mm\n- Pressure 2 $(P2)$ = 80 kPa\n- Flow rate (Q) = 18 L/s\nRequired:\n- Head loss (HL)",
+          "media": [
+            "/media/image6.png"
+          ],
+          "solutionText": "",
+          "solutionSteps": [
+            "$$\\frac{v^2}{2g}\\rightarrow\\frac{8Q^2}{\\pi^2gD^4}$$",
+            "$$E_1-HL=E_2$$",
+            "$$(\\frac{v^2}{2g}+\\frac{P}{\\delta}+z)_1-HL=(\\frac{v^2}{2g}+\\frac{P}{\\delta}+z)_2$$",
+            "$$\\frac{8{(0.018 m^3/s)}^2}{\\pi^2(9.81 m/s^2){(0.35 m)}^4}+\\frac{120 kPa}{9.81 kN/m^3}+0-HL=\\frac{8{(0.018 m^3/s)}^2}{\\pi^2(9.81 m/s^2){(0.125 m)}^4}+\\frac{80 kPa}{9.81 kN/m^3}+0$$",
+            "$$\\mathbf{HL} = \\mathbf{3}.\\mathbf{97} \\mathbf{m}$$"
+          ]
+        },
+        {
+          "questionId": "fundamentals-of-fluid-flow-s08",
+          "date": "2026-01-16",
+          "questionText": "Situation 8 – A liquid having a specific gravity of 1.665 is flowing in a 75 mm diameter pipe. The total head at a given point was found to be 18 Joule per Newton. The elevation of the pipe above the datum is 3.2 m and the pressure in the pipe is 70.6 kPa. Compute for the velocity of flow and the horsepower in the stream at that point.\nGiven:\n- Specific gravity (sg) = 1.665\n- Diameter (D) = 75 mm\n- Total head (E) = 18 Joule per Newton\n- Datum (z) = 3.2 m\n- Pressure (P) = 70.6 kPa\nRequired:\n- Velocity (v)\n- Power (P)",
+          "media": [],
+          "solutionText": "",
+          "solutionSteps": [
+            "$$E=\\frac{v^2}{2g}+\\frac{P}{\\delta}+z$$",
+            "$$18 m = \\frac{v^2}{2\\left(9.81m/s^2\\right)}+\\frac{70.6 kPa}{9.81 kN/m^3}+3.2 m$$",
+            "$$\\mathbf{v}=\\mathbf{14}.\\mathbf{338} \\mathbf{m}/\\mathbf{s}$$",
+            "$$P=Q\\delta E$$",
+            "$$= \\frac{\\pi}{4}(0.075 m)^2(14.338 m/s)[9810 N/m^3(1.665)](18 m)$$",
+            "$$=\\frac{18623.304 watts}{746 hp}$$",
+            "$$\\mathbf{P}=\\mathbf{24}.\\mathbf{964} \\mathbf{hp}$$"
+          ]
+        },
+        {
+          "questionId": "fundamentals-of-fluid-flow-s09",
+          "date": "2026-01-16",
+          "questionText": "Situation 9 – High velocity water flows up an inclined plane as shown. What are the two possible depths of flow at section 2? Neglect losses.\nGiven:\n- Velocity (v) = 9.806 m/s\n- Depth at section 1 $(d1)$ = 500 mm\n- Datum (z) = 2.5 m\n- Channel width (w) = 2 m\nRequired:\n- Two possible depths at section 2 $(d2)$",
+          "media": [
+            "/media/image7.png"
+          ],
+          "solutionText": "",
+          "solutionSteps": [
+            "$$Q=Av$$",
+            "$$=0.5 m(2)(9.806 m/s) $$",
+            "$$Q=9.806 m^3/s$$",
+            "$$E_1=d_1+\\frac{v^2}{2g}$$",
+            "$$=0.5 m+\\frac{(9.806 m/s)^2}{2(9.81 m/s^2)}$$",
+            "$$E_1=5.401 m$$",
+            "$$E_2=E_1-z$$",
+            "$$=5.401 m-2.5 m$$",
+            "$$E_2=2.901 m$$",
+            "$$E_2=d_2+\\frac{v^2}{2g}$$",
+            "$$2.901 m = d_2+\\frac{(\\frac{9.806 m^3/s}{2d_2})}{2(9.81 m/s^2)}$$",
+            "$$\\mathbf{d}_\\mathbf{2}=\\mathbf{2}.\\mathbf{738} \\mathbf{m} \\mathbf{or} \\mathbf{0}.\\mathbf{756} \\mathbf{m}$$"
+          ]
+        },
+        {
+          "questionId": "fundamentals-of-fluid-flow-s10",
+          "date": "2026-01-16",
+          "questionText": "Situation 10 – A turbine is rated 900 hp when the flow of water through is 780 $L/s$. Assuming efficiency of 85\\%, compute for the head acting on the turbine.\nGiven:\n- Power output = 900 hp\n- Flow rate = 780 L/s\n- Efficiency = 85\\%\nRequired:\n- Head extracted (HE)",
+          "media": [],
+          "solutionText": "",
+          "solutionSteps": [
+            "$$Efficiency=\\frac{Output}{Input}(100)$$",
+            "$$0.85=\\frac{900 hp}{Input}$$",
+            "$$P_I=1058.824 hp(764 watts)$$",
+            "$$P_I=789882.353 watts$$",
+            "$$P=Q\\delta HE$$",
+            "$$789882.353 watts=0.78 m^3/s(9810 N/m^3)(HE)$$",
+            "$$\\mathbf{HE}=\\mathbf{103}.\\mathbf{228} \\mathbf{m}$$"
+          ]
+        }
+      ]
+    }
+  ]
+}

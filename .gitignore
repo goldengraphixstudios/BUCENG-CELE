@@ -23,6 +23,10 @@
 # misc
 .DS_Store
 *.pem
+_docx_extract/
+_tmp_docx_paragraphs.json
+output/
+__pycache__/
 
 # debug
 npm-debug.log*

@@ -1,36 +1,68 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# BU Civil Engineering Library & Board Exam Review
 
-## Getting Started
+Modern, responsive exam review hub for Bicol University Civil Engineering students. It ships with local-first data, topic navigation, search + filters, and collapsible solutions.
 
-First, run the development server:
+## Quick Start
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Data Pipeline
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Source data lives in `sample.docx`. To regenerate the JSON dataset and extract images:
 
-## Learn More
+```bash
+python scripts/extract_docx.py
+```
 
-To learn more about Next.js, take a look at the following resources:
+Outputs:
+- `data/bu-ce-library.json`
+- `public/media/*`
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Build
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run build
+npm run start
+```
 
-## Deploy on Vercel
+## GitHub Pages Deployment
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+This repo is configured to deploy automatically to GitHub Pages using
+`.github/workflows/deploy.yml`.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Steps:
+1. Push to the `main` branch.
+2. GitHub Actions builds a static export and deploys it to Pages.
+
+The site will be available at:
+`https://goldengraphixstudios.github.io/BUCENG-CELE/`
+
+If you ever change the repo name, update `NEXT_PUBLIC_BASE_PATH` in
+`.github/workflows/deploy.yml` and the `basePath` in `next.config.ts`.
+
+## Playwright Checks
+
+Install browsers once:
+
+```bash
+npx playwright install
+```
+
+Run UI checks + screenshots:
+
+```bash
+npm run test:e2e
+```
+
+Artifacts are saved in `output/playwright`.
+
+## Project Notes
+
+- Dark mode is client-persisted via `localStorage` and respects system preferences.
+- LaTeX rendering is handled with KaTeX (`react-katex`).
+- Search and filters run entirely client-side for instant updates.
